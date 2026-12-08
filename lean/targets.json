@@ -24,6 +24,30 @@
           "value": "这条同余式确定了卡塔兰数与二项式系数之积在一类下标上的余数。只要正下标的五进制表示仅含 0 和 1 且末位是 0，就能读出该项模 5 的余数。"
         }
       },
+      "review": {
+        "boundary_cases": "At sequence index zero, A365771 lists a(0)=1. Lean truncates 3*0-1 to 0 and returns 1. The digit predicate includes the empty base-five representation of zero, and the positivity premise excludes m=0 from the congruence.",
+        "correspondence": {
+          "conclusion": "For every such m, the remainder of the A365771 term at index 5*m on division by five is four.",
+          "correspondence": "Reindexing by the positive value m = A033042(n) is reversible by reading the base-five digits of m as a binary numeral. The two frozen definitions and quantified congruence are definitionally equal to the fixed TrureTuring a, InA033042 and claim.",
+          "definitions": "The sequence formula agrees with A365771 Name (%N) and its Catalan product in Formula (%F). The first quotient is an exact natural division. A033042 revision 92, Name and Comments, identify finite sums of distinct nonnegative powers of five with the natural numbers having only the digits 0 and 1 in base five.",
+          "hypotheses": "A033042 begins at index zero with value zero. Its nth term reads the binary digits of n in base five, so the positive indices enumerate exactly its positive values. The target requires both 0 < m and membership in that digit set.",
+          "reviewer": "site-review-NaKlzlazGKf0BuiHpbO4zPQKbOZJ1EOQWNsrIg9xW_g",
+          "scope": "Conjecture (1) covers 5m with positive A033042 values m. Conjecture (2) covers 5m+1 with positive m and residue two. Conjecture (3) gives residue zero outside its exceptional set, with zero admitted as an exceptional multiplier. All three are independently stated in A365771 Comments.",
+          "source_statement": "A365771 revision 23, Comments (%C), Conjecture (1): a(5*A033042(n)) == 4 (mod 5) for n > 0."
+        },
+        "dependencies": "The frozen target imports only Mathlib.Data.Nat.Choose.Basic and Mathlib.Data.Nat.Digits.Defs. The separately compiled proof uses TrureTuring commit 6a75e45ffa17e072af804ba14016546336421869 via D5.S1.Recurrence.Residue.HannaA365771.result.",
+        "domains": "The original sequence indices, exponents, eligible values and Lean definitions are over the natural numbers.",
+        "evidence": {
+          "audit_sha256": "abe2b7c89aaa05d0e25a7bcb5940491ffca4aa1c5ef7c2a7d4cf57ed13ee76f5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9e70542d2942fb8840aa9075be6cd0d8a78076f88afe2e679637ed8ecd6d5026"
+        },
+        "nonvacuity": "The first positive value is m=1. It has the base-five digit 1 and the frozen definition gives a(5) % 5 = 4. The powers 5^j for all nonnegative j give further admissible inputs.",
+        "preparer": "site-publication-e13359395d1daa12ba5a19b6f3c9db543b39cc91",
+        "reviewer": "site-review-NaKlzlazGKf0BuiHpbO4zPQKbOZJ1EOQWNsrIg9xW_g",
+        "source_sha256": "bc8fe894e340bdec945af0525173398ffe86f58050f5e8e4b14ed1a43a44632c",
+        "target_digest": "ce43ee1c2db9cc136e44230e1b16eb7a14e0a731014cc9d11dafdbb7f71a89a2"
+      },
       "source": {
         "authors": [
           "Paul D. Hanna"
@@ -34,7 +58,7 @@
         "revision": "e13359395d1daa12ba5a19b6f3c9db543b39cc91",
         "sha256": "bc8fe894e340bdec945af0525173398ffe86f58050f5e8e4b14ed1a43a44632c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ce43ee1c2db9cc136e44230e1b16eb7a14e0a731014cc9d11dafdbb7f71a89a2"
     }
   }
