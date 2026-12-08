@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At sequence index zero, A365771 lists a(0)=1. Lean truncates 3*0-1 to 0 and returns 1. The digit predicate includes the empty base-five representation of zero, and the positivity premise excludes m=0 from the congruence.",
+      "clause": "a365771-sequence",
+      "conclusion": "For every such m, the remainder of the A365771 term at index 5*m on division by five is four.",
+      "definitions": "The sequence formula agrees with A365771 Name (%N) and its Catalan product in Formula (%F). The first quotient is an exact natural division. A033042 revision 92, Name and Comments, identify finite sums of distinct nonnegative powers of five with the natural numbers having only the digits 0 and 1 in base five.",
+      "dependencies": "The frozen target imports only Mathlib.Data.Nat.Choose.Basic and Mathlib.Data.Nat.Digits.Defs. The separately compiled proof uses TrureTuring commit 6a75e45ffa17e072af804ba14016546336421869 via D5.S1.Recurrence.Residue.HannaA365771.result.",
+      "hypotheses": "A033042 begins at index zero with value zero. Its nth term reads the binary digits of n in base five, so the positive indices enumerate exactly its positive values. The target requires both 0 < m and membership in that digit set.",
+      "nonvacuity": "The first positive value is m=1. It has the base-five digit 1 and the frozen definition gives a(5) % 5 = 4. The powers 5^j for all nonnegative j give further admissible inputs.",
+      "quantifiers": "The sequence definition applies to every natural n. The explicit a(0) handles the zero index.",
+      "scope_and_credit": "Conjecture (1) covers 5m with positive A033042 values m. Conjecture (2) covers 5m+1 with positive m and residue two. Conjecture (3) gives residue zero outside its exceptional set, with zero admitted as an exceptional multiplier. All three are independently stated in A365771 Comments. Paul D. Hanna entered the conjecture on October 10, 2023 in A365771 revision 2. Clark Kimberling is credited for the auxiliary sequence A033042. TrureTuring supplies the complete subsequent formal proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At sequence index zero, A365771 lists a(0)=1. Lean truncates 3*0-1 to 0 and returns 1. The digit predicate includes the empty base-five representation of zero, and the positivity premise excludes m=0 from the congruence.",
+      "clause": "positive-a033042-values",
+      "conclusion": "For every such m, the remainder of the A365771 term at index 5*m on division by five is four.",
+      "definitions": "The sequence formula agrees with A365771 Name (%N) and its Catalan product in Formula (%F). The first quotient is an exact natural division. A033042 revision 92, Name and Comments, identify finite sums of distinct nonnegative powers of five with the natural numbers having only the digits 0 and 1 in base five.",
+      "dependencies": "The frozen target imports only Mathlib.Data.Nat.Choose.Basic and Mathlib.Data.Nat.Digits.Defs. The separately compiled proof uses TrureTuring commit 6a75e45ffa17e072af804ba14016546336421869 via D5.S1.Recurrence.Residue.HannaA365771.result.",
+      "hypotheses": "A033042 begins at index zero with value zero. Its nth term reads the binary digits of n in base five, so the positive indices enumerate exactly its positive values. The target requires both 0 < m and membership in that digit set.",
+      "nonvacuity": "The first positive value is m=1. It has the base-five digit 1 and the frozen definition gives a(5) % 5 = 4. The powers 5^j for all nonnegative j give further admissible inputs.",
+      "quantifiers": "The predicate quantifies over every digit in the base-five expansion of the natural number m.",
+      "scope_and_credit": "Conjecture (1) covers 5m with positive A033042 values m. Conjecture (2) covers 5m+1 with positive m and residue two. Conjecture (3) gives residue zero outside its exceptional set, with zero admitted as an exceptional multiplier. All three are independently stated in A365771 Comments. Paul D. Hanna entered the conjecture on October 10, 2023 in A365771 revision 2. Clark Kimberling is credited for the auxiliary sequence A033042. TrureTuring supplies the complete subsequent formal proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At sequence index zero, A365771 lists a(0)=1. Lean truncates 3*0-1 to 0 and returns 1. The digit predicate includes the empty base-five representation of zero, and the positivity premise excludes m=0 from the congruence.",
+      "clause": "a365771-conjecture-one",
+      "conclusion": "For every such m, the remainder of the A365771 term at index 5*m on division by five is four.",
+      "definitions": "The sequence formula agrees with A365771 Name (%N) and its Catalan product in Formula (%F). The first quotient is an exact natural division. A033042 revision 92, Name and Comments, identify finite sums of distinct nonnegative powers of five with the natural numbers having only the digits 0 and 1 in base five.",
+      "dependencies": "The frozen target imports only Mathlib.Data.Nat.Choose.Basic and Mathlib.Data.Nat.Digits.Defs. The separately compiled proof uses TrureTuring commit 6a75e45ffa17e072af804ba14016546336421869 via D5.S1.Recurrence.Residue.HannaA365771.result.",
+      "hypotheses": "A033042 begins at index zero with value zero. Its nth term reads the binary digits of n in base five, so the positive indices enumerate exactly its positive values. The target requires both 0 < m and membership in that digit set.",
+      "nonvacuity": "The first positive value is m=1. It has the base-five digit 1 and the frozen definition gives a(5) % 5 = 4. The powers 5^j for all nonnegative j give further admissible inputs.",
+      "quantifiers": "The target quantifies over every natural m, including every positive value in the range of A033042.",
+      "scope_and_credit": "Conjecture (1) covers 5m with positive A033042 values m. Conjecture (2) covers 5m+1 with positive m and residue two. Conjecture (3) gives residue zero outside its exceptional set, with zero admitted as an exceptional multiplier. All three are independently stated in A365771 Comments. Paul D. Hanna entered the conjecture on October 10, 2023 in A365771 revision 2. Clark Kimberling is credited for the auxiliary sequence A033042. TrureTuring supplies the complete subsequent formal proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9e70542d2942fb8840aa9075be6cd0d8a78076f88afe2e679637ed8ecd6d5026",
+  "repository": "lean4human/L4H-20261208-054141-C995-OEISA365771HannaFirstModFive",
+  "reviewer_operation": "site-review-NaKlzlazGKf0BuiHpbO4zPQKbOZJ1EOQWNsrIg9xW_g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "A365771 revision 23 gives the sequence in Name (%N) and three numbered conjectures in Comments (%C). The frozen manuscript's first section and assumptions reproduce the sequence, the admissible positive values, and the complete first congruence. The identified source excerpts account for its definition, domain, hypotheses and conclusion. A033042 revision 92 gives the offset, digit characterization and a binary-to-base-five enumeration, which justifies substituting positive sequence values for positive sequence indices. Revision 2 identifies Hanna's original addition.",
+  "source_digest": "bc8fe894e340bdec945af0525173398ffe86f58050f5e8e4b14ed1a43a44632c",
+  "target_id": "proposition"
+}
